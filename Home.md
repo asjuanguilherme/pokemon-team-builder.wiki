@@ -1,6 +1,3 @@
-
-![pokemon-team-builder-ebon vercel app_(iPhone XR) (1)](https://user-images.githubusercontent.com/40828086/164948854-4918e14d-89cb-4cdf-99e4-bb647910bc0e.png)
-![pokemon-team-builder-ebon vercel app_(iPhone XR)](https://user-images.githubusercontent.com/40828086/164948855-3b0f8195-2ddf-484b-b5ac-a5a2c513c399.png)
-
-![ezgif-3-9a33b3a087](https://user-images.githubusercontent.com/40828086/164949131-8a5e2f60-915e-4f4e-84fe-8ab278e1efbf.gif)
-
+![listagem-de-times](https://user-images.githubusercontent.com/40828086/164949210-abe6b8ea-3792-4276-ab75-4c792c2715ac.png)
+![fluxo-de-interacao](https://user-images.githubusercontent.com/40828086/164949211-468dc2f9-e006-4732-b7e6-7b90056de3d3.gif)
+![construtor-e-listagem](https://user-images.githubusercontent.com/40828086/164949213-00876a75-4df6-4edd-872a-11bf32b13630.png)
